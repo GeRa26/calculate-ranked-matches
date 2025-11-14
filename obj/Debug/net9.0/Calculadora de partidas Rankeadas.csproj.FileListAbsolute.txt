@@ -1,0 +1,14 @@
+C:\Users\geral\OneDrive\Área de Trabalho\Pasta do Dev\LOGICA DE PROG\FORMAÇÃO LP\Calculadora de partidas Rankeadas\bin\Debug\net9.0\Calculadora de partidas Rankeadas.exe
+C:\Users\geral\OneDrive\Área de Trabalho\Pasta do Dev\LOGICA DE PROG\FORMAÇÃO LP\Calculadora de partidas Rankeadas\bin\Debug\net9.0\Calculadora de partidas Rankeadas.deps.json
+C:\Users\geral\OneDrive\Área de Trabalho\Pasta do Dev\LOGICA DE PROG\FORMAÇÃO LP\Calculadora de partidas Rankeadas\bin\Debug\net9.0\Calculadora de partidas Rankeadas.runtimeconfig.json
+C:\Users\geral\OneDrive\Área de Trabalho\Pasta do Dev\LOGICA DE PROG\FORMAÇÃO LP\Calculadora de partidas Rankeadas\bin\Debug\net9.0\Calculadora de partidas Rankeadas.dll
+C:\Users\geral\OneDrive\Área de Trabalho\Pasta do Dev\LOGICA DE PROG\FORMAÇÃO LP\Calculadora de partidas Rankeadas\bin\Debug\net9.0\Calculadora de partidas Rankeadas.pdb
+C:\Users\geral\OneDrive\Área de Trabalho\Pasta do Dev\LOGICA DE PROG\FORMAÇÃO LP\Calculadora de partidas Rankeadas\obj\Debug\net9.0\Calculadora de partidas Rankeadas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\geral\OneDrive\Área de Trabalho\Pasta do Dev\LOGICA DE PROG\FORMAÇÃO LP\Calculadora de partidas Rankeadas\obj\Debug\net9.0\Calculadora de partidas Rankeadas.AssemblyInfoInputs.cache
+C:\Users\geral\OneDrive\Área de Trabalho\Pasta do Dev\LOGICA DE PROG\FORMAÇÃO LP\Calculadora de partidas Rankeadas\obj\Debug\net9.0\Calculadora de partidas Rankeadas.AssemblyInfo.cs
+C:\Users\geral\OneDrive\Área de Trabalho\Pasta do Dev\LOGICA DE PROG\FORMAÇÃO LP\Calculadora de partidas Rankeadas\obj\Debug\net9.0\Calculadora de partidas Rankeadas.csproj.CoreCompileInputs.cache
+C:\Users\geral\OneDrive\Área de Trabalho\Pasta do Dev\LOGICA DE PROG\FORMAÇÃO LP\Calculadora de partidas Rankeadas\obj\Debug\net9.0\Calculadora de partidas Rankeadas.dll
+C:\Users\geral\OneDrive\Área de Trabalho\Pasta do Dev\LOGICA DE PROG\FORMAÇÃO LP\Calculadora de partidas Rankeadas\obj\Debug\net9.0\refint\Calculadora de partidas Rankeadas.dll
+C:\Users\geral\OneDrive\Área de Trabalho\Pasta do Dev\LOGICA DE PROG\FORMAÇÃO LP\Calculadora de partidas Rankeadas\obj\Debug\net9.0\Calculadora de partidas Rankeadas.pdb
+C:\Users\geral\OneDrive\Área de Trabalho\Pasta do Dev\LOGICA DE PROG\FORMAÇÃO LP\Calculadora de partidas Rankeadas\obj\Debug\net9.0\Calculadora de partidas Rankeadas.genruntimeconfig.cache
+C:\Users\geral\OneDrive\Área de Trabalho\Pasta do Dev\LOGICA DE PROG\FORMAÇÃO LP\Calculadora de partidas Rankeadas\obj\Debug\net9.0\ref\Calculadora de partidas Rankeadas.dll
